@@ -1,0 +1,2 @@
+[2026-05-09 14:53:54] AcctNum: 1 | Type: DEPOSIT    | Amount: +1000.00 | NewBalance: 3000.00
+[2026-05-09 14:55:37] AcctNum: 7 | Type: DEPOSIT    | Amount: +5000.00 | NewBalance: 10000.00
